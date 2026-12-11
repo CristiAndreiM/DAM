@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Aeroport</string>
+
+    <!-- Cerinta 2: valorile pentru Spinner -->
+    <string-array name="companii_aeriene">
+        <item>TAROM</item>
+        <item>Wizz Air</item>
+        <item>Ryanair</item>
+        <item>Lufthansa</item>
+    </string-array>
+
+    <!-- MainActivity -->
+    <string name="titlu_aeroport">Aeroport</string>
+    <string name="format_aeroport">Aeroport: %1$s</string>
+    <string name="btn_adauga">Adaugă</string>
+    <string name="btn_sorteaza">Sortează (preț)</string>
+    <string name="btn_json">Încarcă JSON</string>
+    <string name="btn_export">Export TXT</string>
+    <string name="btn_import">Import TXT</string>
+    <string name="btn_filtreaza">Filtrează</string>
+    <string name="btn_toate">Toate</string>
+    <string name="hint_valoare">Valoare: preț max / procent / nr. locuri</string>
+    <string name="btn_salveaza_bd">Salvează în BD</string>
+    <string name="btn_toate_bd">Toate din BD</string>
+    <string name="btn_pret_max">Preț &lt; valoare</string>
+    <string name="btn_majorare">Majorare % (companie)</string>
+    <string name="btn_sterge_locuri">Șterge locuri &lt; valoare</string>
+
+    <!-- AdaugaZborActivity -->
+    <string name="hint_cod">Cod zbor (ex. RO301)</string>
+    <string name="hint_destinatie">Destinație</string>
+    <string name="hint_nr_locuri">Număr locuri</string>
+    <string name="hint_pret">Preț (lei)</string>
+    <string name="lbl_companie">Companie:</string>
+    <string name="cb_international">Zbor internațional</string>
+    <string name="btn_salveaza">Salvează</string>
+    <string name="btn_actualizeaza">Actualizează</string>
+
+    <!-- DetaliiZborActivity -->
+    <string name="titlu_detalii">Detalii zbor</string>
+    <string name="btn_inapoi">Înapoi</string>
+    <string name="format_detalii">Cod: %1$s\nDestinație: %2$s\nCompanie: %3$s\nLocuri: %4$d\nPreț: %5$.2f lei\nInternațional: %6$s</string>
+
+    <!-- Dialoguri -->
+    <string name="dlg_detalii_titlu">Zborul %1$s</string>
+    <string name="dlg_stergere_titlu">Confirmare ștergere</string>
+    <string name="dlg_stergere_mesaj">Ștergi zborul %1$s?</string>
+    <string name="btn_detalii">Detalii</string>
+    <string name="btn_editeaza">Editează</string>
+    <string name="btn_inchide">Închide</string>
+    <string name="da">Da</string>
+    <string name="nu">Nu</string>
+
+    <!-- Mesaje (Toast) -->
+    <string name="msg_pornire">Aplicația a pornit</string>
+    <string name="msg_adaugat">Zbor adăugat</string>
+    <string name="msg_actualizat">Zbor actualizat</string>
+    <string name="msg_sters">Zbor șters</string>
+    <string name="msg_filtrare">%1$d zboruri %2$s</string>
+    <string name="msg_inserate">%1$d zboruri inserate în BD</string>
+    <string name="msg_select">%1$d zboruri găsite</string>
+    <string name="msg_update">%1$d zboruri actualizate</string>
+    <string name="msg_delete">%1$d zboruri șterse</string>
+    <string name="msg_export">%1$d zboruri internaționale scrise în fișier</string>
+    <string name="msg_fisier_gol">Fișierul este gol</string>
+
+    <!-- Erori -->
+    <string name="msg_campuri_goale">Completează toate câmpurile!</string>
+    <string name="err_obligatoriu">Câmp obligatoriu</string>
+    <string name="err_locuri">Numărul de locuri trebuie să fie mai mare decât 0</string>
+    <string name="err_numar">Valoare numerică invalidă</string>
+    <string name="err_retea">Eroare la descărcarea JSON-ului. Verifică link-ul de pe jsonkeeper.</string>
+    <string name="err_json">JSON invalid</string>
+    <string name="err_scriere">Eroare la scriere</string>
+    <string name="err_citire">Fișierul nu există. Apasă întâi Export TXT.</string>
+</resources>
