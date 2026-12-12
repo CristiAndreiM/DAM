@@ -129,8 +129,32 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(this, "Pret salvat", Toast.LENGTH_SHORT).show();
             }
         });
+
+        TelefonDAO dao = TelefonDB.getInstance(getApplicationContext()).getTelefonDAO();
+
+        binding.btnInsert.setOnClickListener(v->{
+            for(Telefon t : listaTelefoane)
+                dao.insertTelefon(t);
+        });
+
+        binding.btnSelect.setOnClickListener(v -> afiseaza(dao.getTelefoane()));
+        binding.btnUpdate.setOnClickListener(v->{
+            int nr = dao.scadePretSecond(10);
+            Toast.makeText(this, "Au fost modificate: " + nr + " campuri", Toast.LENGTH_SHORT).show();
+            afiseaza(dao.getTelefoane());
+        });
+        binding.btnDelete.setOnClickListener(v -> {
+            int nrSterse = dao.stergeTelefoaneDupaStoc(10);
+            Toast.makeText(this, "Au fost sterse: " + nrSterse + " telefoane", Toast.LENGTH_SHORT).show();
+            afiseaza(dao.getTelefoane());
+        });
     }
 
+    public void afiseaza(List<Telefon> result) {
+        listaTelefoane.clear();
+        listaTelefoane.addAll(result);
+        adapter.notifyDataSetChanged();
+    }
     public void incarcareTelefoaneDinRetea() {
         Thread thread = new Thread(() -> {
             HttpsManager httpsManager = new HttpsManager(urlTelefoane);
